@@ -1,7 +1,8 @@
 # makefun-3-ingredient-recipe
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--jackxyz72--the--3--ingredient--home--recipe--that--tastes--c8a3559f-blue)](https://make.fun/bounties/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
-[![GitHub](https://img.shields.io/badge/GitHub-CWH6666%2Fmakefun--3--ingredient--recipe-black)](https://github.com/CWH6666/makefun-3-ingredient-recipe)
+[![make.fun · u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/CWH6666/makefun-3-ingredient-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/CWH6666/makefun-3-ingredient-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
 A one-line, three-ingredient home recipe that tastes expensive: dried spaghetti, eggs, and Parmesan, transformed by off-heat tossing with starchy pasta water, a one-minute rest, and a high twirl. The entry is a single line of at most 160 characters, specific and cookable as written.
 
